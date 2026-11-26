@@ -1,0 +1,292 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f6f8;
+  color: #222;
+}
+
+/* =========================
+   LOGIN PAGE
+========================= */
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eeeeee;
+}
+
+.login-card {
+  width: 400px;
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12);
+}
+
+.login-card h1 {
+  text-align: center;
+  margin: 0 0 5px;
+  font-size: 32px;
+}
+
+.login-title {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.login-card label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.login-button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 25px;
+  border: none;
+  background: #222;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.login-button:hover {
+  background: #444;
+}
+
+.login-info {
+  margin-top: 25px;
+  padding: 12px;
+  background: #f5f5f5;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.login-info p {
+  margin: 5px 0;
+}
+
+.error {
+  color: rgb(146, 224, 245);
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.dashboard {
+  min-height: 100vh;
+  background: white;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 45px 80px 30px;
+  border-bottom: 1px solid #eee;
+}
+
+.small-heading {
+  font-size: 18px;
+  color: #666;
+  margin: 0 0 15px;
+}
+
+.dashboard-header h1 {
+  font-size: 52px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.welcome-section {
+  text-align: center;
+  min-width: 180px;
+}
+
+.welcome-section p {
+  margin: 10px 0 3px;
+  color: #62d0eb;
+}
+
+.welcome-section strong {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.logout-button {
+  padding: 7px 18px;
+  background: white;
+  border: 1px solid #36a2e5;
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background: #eee;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.dashboard-content {
+  padding: 50px 80px;
+}
+
+.table-heading h2 {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.user-table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 1100px;
+}
+
+.user-table th {
+  text-align: left;
+  font-size: 16px;
+  padding: 12px 10px;
+  border-bottom: 2px solid #ddd;
+}
+
+.user-table td {
+  padding: 13px 10px;
+  border-bottom: 1px solid #ddd;
+  font-size: 15px;
+}
+
+.user-table tr:hover {
+  background: #fafafa;
+}
+
+.actions {
+  white-space: nowrap;
+}
+
+.actions button {
+  padding: 6px 12px;
+  margin-right: 5px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.edit-button {
+  background: white;
+  border: 1px solid #64c7db;
+}
+
+.delete-button {
+  background: white;
+  border: 1px solid #75cadf;
+}
+
+.edit-button:hover,
+.delete-button:hover {
+  background: #eeeeee;
+}
+
+/* =========================
+   EDIT POPUP
+========================= */
+
+.edit-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.edit-box {
+  background: white;
+  width: 420px;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.edit-box h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.edit-box label {
+  display: block;
+  margin-bottom: 6px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.edit-box input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.edit-actions {
+  margin-top: 25px;
+  display: flex;
+  gap: 10px;
+}
+
+.save-button,
+.cancel-button {
+  padding: 9px 18px;
+  border: 1px solid #87dbf7;
+  background: white;
+  cursor: pointer;
+}
+
+.save-button:hover,
+.cancel-button:hover {
+  background: #eee;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 800px) {
+  .dashboard-header {
+    padding: 30px;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .dashboard-content {
+    padding: 30px;
+    overflow-x: auto;
+  }
+
+  .user-table {
+    min-width: 750px;
+  }
+}

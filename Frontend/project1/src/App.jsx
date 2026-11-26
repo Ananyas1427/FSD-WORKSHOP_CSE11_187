@@ -1,5 +1,7 @@
     import { useState } from "react";
 import "./App.css";
+import axios from "axios";
+import cors from "cors";
 
 function App() {
   const [method, setMethod] = useState("GET");

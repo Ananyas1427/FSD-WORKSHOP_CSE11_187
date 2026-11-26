@@ -7,6 +7,7 @@ dotenv.config()
 
 const port=3000;
 const app = express();
+app.use(cors());
 app.use(express.json())
 const array = [
     {
